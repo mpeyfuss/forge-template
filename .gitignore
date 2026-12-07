@@ -2,8 +2,12 @@
 cache/
 out/
 
-# Ignores broadcast logs
-broadcast/
+# Broadcast logs (keep timestamped testnet/mainnet runs; ignore local, dry-run, and latest/lock files)
+broadcast/**/31337/
+broadcast/**/dry-run/
+broadcast/**/*-latest/
+broadcast/**/run-latest*
+broadcast/**/*.recovery.lock
 
 # Docs
 docs/
